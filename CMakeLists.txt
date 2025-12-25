@@ -178,9 +178,6 @@ set(srcs            "modules/common/misc/dsps_pwroftwo.cpp"
                     "modules/fir/fixed/dsps_firmr_s16_ansi.c"
                     "modules/fir/resampler/dsps_resampler_mr.c"
                     "modules/fir/resampler/dsps_resampler_ph.c"
-# EKF files
-                    "modules/kalman/ekf/common/ekf.cpp"
-                    "modules/kalman/ekf_imu13states/ekf_imu13states.cpp"
                     )
 
 
